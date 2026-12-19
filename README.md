@@ -1,3 +1,6 @@
+> Documentation status checked 19 Dec 2026 (structural review). Grade C+. Canonical home Infinity-Trancendos/infinity-adminOS. Readiness V2-V4 + PROJECT_PULSE: UNVERIFIED 19 Dec 2026 — build pilot contradicts readiness (frozen install fails, apps/shell syntax errors). Treat claims unverified until re-tested.
+> Superseded material archived never deleted.
+
 # ∞ Infinity OS
 
 > **A browser-native, AI-augmented, modular Virtual Operating System Platform**  
